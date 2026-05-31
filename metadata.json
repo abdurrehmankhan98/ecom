@@ -1,0 +1,6 @@
+{
+  "name": "Online Shoppi",
+  "description": "Premium e-commerce clothing shop in Nepal featuring streetwear hoodies, minimal tees, cargo pants, and denim jackets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
